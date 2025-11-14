@@ -1,0 +1,45 @@
+/* */
+dt{
+	text-decoration:underline;
+}
+h1{ 
+	font-weight:900;
+	font-family:"Times New Roman", times, serif;
+	text-align:center;
+    font-size: 7vw;
+	color:blue;
+}
+html, body{
+	background: linear-gradient(0deg, rgba(63, 94, 251, 1) 0%, rgba(252, 70, 107, 1) 100%);
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	
+}
+a{ 
+	font-weight:450;
+	font-family:"Times New Roman", times, serif;
+	color:white;
+	font-size: 4vw;
+	text-align: center;
+}
+h2{ 
+	font-weight:900;
+	font-family:"Times New Roman", times, serif;
+	text-align:center;
+	color:white;
+    font-size: 2em;
+}
+table, td, th {
+	border-width: 1px;
+	border-color:black;
+	border-style: solid;
+	
+}
+td, th {
+	  font-size: 0.85vw;
+}
+table {
+  width: 100%;
+
+}
+	
